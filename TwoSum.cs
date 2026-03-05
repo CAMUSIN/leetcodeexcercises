@@ -1,4 +1,4 @@
-public class Solution {
+public class TwoSum {
 
     // Solución O(n^2)
     public int[] TwoSumN2(int[] nums, int target) {
